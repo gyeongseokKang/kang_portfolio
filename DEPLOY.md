@@ -21,3 +21,8 @@
 
 ## 배포 상태
 빌드 시 `/version.json` = `{ sha, builtAt }` (WORKERS_CI_COMMIT_SHA → CF_PAGES_COMMIT_SHA → VERCEL_GIT_COMMIT_SHA → git).
+
+## SWC 네이티브 캐시 (Workers Builds)
+- `@swc/core` 1.16+는 네이티브 애드온을 캐시 폴더에 풀어서 불러오는데, 캐시 폴더의 상위 폴더가 다른 사용자도 쓸 수 있고 sticky 보호가 없으면 로드를 거부한다(`ERR_SWC_NATIVE_CACHE`).
+- Workers Builds는 `HOME`(/opt/buildhome)과 `/tmp`가 이 검사에 걸려 `next.config.ts` 로드가 `Failed to load native binding`으로 실패한다(next-intl 플러그인이 `@swc/core`를 불러옴).
+- 그래서 빌드 명령이 `scripts/swc-native-cache.mjs`로 안전한 폴더(`/dev/shm` → TMPDIR → HOME, CI에서는 HOME 쓰기 권한 정리)를 골라 `SWC_NATIVE_BINDING_CACHE`로 넘긴다.
