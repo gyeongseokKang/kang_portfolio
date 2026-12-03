@@ -4,6 +4,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "kang-portfolio",
   "compatibility_date": "2026-11-01",
+  // PR 브랜치 빌드의 미리보기 배포(npx wrangler preview)에 필요. 비워 두면 최상위 설정을 그대로 쓴다.
+  "previews": {},
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
