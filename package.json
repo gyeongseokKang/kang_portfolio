@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "if [ -n \"$WORKERS_CI\" ]; then SWC_NATIVE_BINDING_CACHE=$(node scripts/swc-native-cache.mjs) STATIC_EXPORT=1 next build; else next build --turbopack; fi",
+    "build": "if [ -n \"$WORKERS_CI\" ]; then STATIC_EXPORT=1 next build; else next build --turbopack; fi",
     "start": "next start",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
@@ -12,7 +12,7 @@
     "ci:lint": "biome ci --reporter=github .",
     "prepare": "husky",
     "prebuild": "node scripts/write-version.mjs public",
-    "build:cf": "node scripts/write-version.mjs public && SWC_NATIVE_BINDING_CACHE=$(node scripts/swc-native-cache.mjs) STATIC_EXPORT=1 next build",
+    "build:cf": "node scripts/write-version.mjs public && STATIC_EXPORT=1 next build",
     "indexnow": "node scripts/indexnow.mjs"
   },
   "lint-staged": {
