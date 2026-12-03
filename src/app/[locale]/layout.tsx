@@ -95,6 +95,11 @@ export default async function LocaleLayout({
           name="naver-site-verification"
           content="caf276500aef5508a9380ca9dad2f487f9a13c54"
         />
+        {/* 네이버 서치어드바이저: portfolio.handykang.com 소유 확인 */}
+        <meta
+          name="naver-site-verification"
+          content="191475d8cfb5059c76fbb480771bae5199bd2e97"
+        />
       </head>
       <body>
         <ThemeProvider

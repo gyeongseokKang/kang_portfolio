@@ -12,7 +12,8 @@
     "ci:lint": "biome ci --reporter=github .",
     "prepare": "husky",
     "prebuild": "node scripts/write-version.mjs public",
-    "build:cf": "node scripts/write-version.mjs public && STATIC_EXPORT=1 next build"
+    "build:cf": "node scripts/write-version.mjs public && STATIC_EXPORT=1 next build",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "lint-staged": {
     "*.{js,ts,cjs,mjs,d.ts,jsx,tsx,json,jsonc,css}": [
