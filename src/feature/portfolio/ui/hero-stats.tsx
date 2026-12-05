@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
+import { NumberTicker } from "@/components/motion/number-ticker";
 import {
   HoverCard,
   HoverCardContent,
@@ -16,7 +17,7 @@ const BOOK_URL = "https://product.kyobobook.co.kr/detail/S000218081064";
 
 type Stat = {
   key: string;
-  label: string;
+  label: ReactNode;
   href: string;
   external?: boolean;
   card: ReactNode;
@@ -57,7 +58,10 @@ export function HeroStats() {
   const stats: Stat[] = [
     {
       key: "years",
-      label: t("intro.stat_years", { years: N년차 }),
+      label: t.rich("intro.stat_years", {
+        years: N년차,
+        num: () => <NumberTicker value={N년차} duration={1.2} />,
+      }),
       href: "#Career",
       card: (
         <StatCardShell

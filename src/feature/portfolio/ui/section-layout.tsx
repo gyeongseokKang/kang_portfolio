@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { cn } from "@/lib/utils";
 
 const containerVariants = {
@@ -40,13 +41,10 @@ export default function SectionLayout({
       whileInView="show"
       viewport={{ once: true, amount: "some" }}
     >
-      <motion.div
-        className={cn("space-y-2 container mx-auto")}
-        variants={itemVariants}
-      >
+      <ScrollReveal className="container mx-auto space-y-2" amount={0.6}>
         <h2 className="text-3xl font-bold">{title}</h2>
         <p className="text-muted-foreground">{description}</p>
-      </motion.div>
+      </ScrollReveal>
       <motion.div
         variants={itemVariants}
         className={cn(
