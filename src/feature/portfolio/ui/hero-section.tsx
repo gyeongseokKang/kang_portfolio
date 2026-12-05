@@ -5,6 +5,8 @@ import { motion, type Variants } from "motion/react";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { IoLogoGithub, IoLogoLinkedin } from "react-icons/io5";
+import { CopyButton } from "@/components/motion/copy-button";
+import { TextShimmer } from "@/components/motion/text-shimmer";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { BlogInfoItem } from "./blog-info-item";
@@ -29,9 +31,10 @@ const item: Variants = {
 };
 
 const LINKS = {
-  github: "https://github.com/gyeongseokKang",
+  github: "https://github.com/handykang",
   linkedin:
     "https://www.linkedin.com/in/%EA%B2%BD%EC%84%9D-%EA%B0%95-5190751aa/",
+  email: "handy.kang.dev@gmail.com",
 } as const;
 
 function HeroHeader() {
@@ -45,9 +48,13 @@ function HeroHeader() {
         <h1 className="text-balance text-4xl font-bold tracking-tight lg:text-5xl">
           {t("title")}
         </h1>
-        <p className="text-sm font-medium italic tracking-wide text-primary/80 lg:text-base">
+        <TextShimmer
+          as="p"
+          duration={3}
+          className="text-sm font-medium italic tracking-wide lg:text-base"
+        >
           Building tools that make things handy.
-        </p>
+        </TextShimmer>
         <p className="text-base font-medium text-foreground/80 lg:text-lg">
           {t("role")}
         </p>
@@ -77,6 +84,12 @@ function HeroHeader() {
             {t("cta_linkedin")}
           </Link>
         </Button>
+        <CopyButton
+          value={LINKS.email}
+          showLabel
+          labels={{ copy: t("cta_email"), copied: t("cta_email_copied") }}
+          className="h-8 rounded-md px-2.5 text-foreground shadow-xs"
+        />
       </div>
     </div>
   );

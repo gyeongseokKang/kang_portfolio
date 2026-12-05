@@ -3,7 +3,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/gyeongseokKang/gyeongseokKang.github.io">
+  <a href="https://github.com/handykang/gyeongseokKang.github.io">
     <img src="https://user-images.githubusercontent.com/61446585/136156853-333c68c0-aebe-497f-925a-eebea33f53d1.png" alt="Logo" width="100" height="100">
   </a>
 
@@ -23,7 +23,7 @@
 
 
 ### v2
-![포폴 리뉴얼](https://github.com/gyeongseokKang/kang_portfolio/assets/61446585/e1db7ffb-8f7b-4770-a5cb-1faee4894321)
+![포폴 리뉴얼](https://github.com/handykang/kang_portfolio/assets/61446585/e1db7ffb-8f7b-4770-a5cb-1faee4894321)
 
 
 ### v1

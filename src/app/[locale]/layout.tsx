@@ -9,8 +9,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ThemeProvider } from "next-themes";
 import { BottomDock } from "@/components/bottom-dock";
 import { LocaleSwitcher } from "@/components/LocaleSwitcher";
+import { ThemeToggle } from "@/components/motion/theme-toggle";
 import { ScrollToTop } from "@/components/scroll-to-top";
-import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
+import { buttonVariants } from "@/components/ui/button";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import { routing } from "@/i18n/routing";
@@ -114,7 +115,15 @@ export default async function LocaleLayout({
               <main className="relative min-w-0 w-full overflow-x-clip">
                 <ScrollProgress />
                 <div className="fixed top-2 right-2 z-50 flex gap-2 ">
-                  <AnimatedThemeToggler />
+                  <ThemeToggle
+                    variant="circle"
+                    start="top-right"
+                    className={buttonVariants({
+                      variant: "outline",
+                      size: "icon-sm",
+                    })}
+                    iconClassName="size-4"
+                  />
                   <LocaleSwitcher />
                 </div>
                 <div className="min-w-0 max-w-full overflow-x-clip">

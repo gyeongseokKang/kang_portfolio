@@ -19,7 +19,7 @@ const DATA = {
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://github.com/gyeongseokKang",
+        url: "https://github.com/handykang",
         icon: IoLogoGithub,
       },
       LinkedIn: {

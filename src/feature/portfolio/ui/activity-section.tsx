@@ -35,7 +35,7 @@ export default function ActivitySection() {
     {
       title: "handy-snippets",
       desc: t("opensource.handy-snippets"),
-      href: "https://github.com/gyeongseokKang/handy-snippets",
+      href: "https://github.com/handykang/handy-snippets",
     },
   ];
 

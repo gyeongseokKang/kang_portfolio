@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { TiltCard } from "@/components/motion/tilt-card";
 import { StackChip } from "@/components/stack-chip";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -143,7 +144,7 @@ export default function ProjectSection() {
       title: t("handy-writer.name"),
       description: t("handy-writer.description"),
       poster: "/images/project/handy-writer.webp",
-      link: "https://github.com/gyeongseokKang/handy-writer",
+      link: "https://github.com/handykang/handy-writer",
       stacks: [
         "Electron",
         "React",
@@ -174,7 +175,7 @@ export default function ProjectSection() {
       description: t("portfolio-site.description"),
       poster: "/images/project/portfolio-site.webp",
       recording: "/images/project/포트폴리오_웹.gif",
-      link: "https://github.com/gyeongseokKang/kang_portfolio",
+      link: "https://github.com/handykang/kang_portfolio",
       stacks: [
         "React",
         "Typescript",
@@ -261,7 +262,9 @@ export default function ProjectSection() {
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {projects.map((p) => (
           <motion.div key={p.id} variants={itemVariants} className="min-w-0">
-            <ProjectCard p={p} labels={labels} />
+            <TiltCard max={6} className="h-full rounded-xl">
+              <ProjectCard p={p} labels={labels} />
+            </TiltCard>
           </motion.div>
         ))}
       </div>
