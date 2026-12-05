@@ -31,7 +31,7 @@ const item: Variants = {
 };
 
 const LINKS = {
-  github: "https://github.com/gyeongseokKang",
+  github: "https://github.com/handykang",
   linkedin:
     "https://www.linkedin.com/in/%EA%B2%BD%EC%84%9D-%EA%B0%95-5190751aa/",
   email: "handy.kang.dev@gmail.com",

@@ -144,7 +144,7 @@ export default function ProjectSection() {
       title: t("handy-writer.name"),
       description: t("handy-writer.description"),
       poster: "/images/project/handy-writer.webp",
-      link: "https://github.com/gyeongseokKang/handy-writer",
+      link: "https://github.com/handykang/handy-writer",
       stacks: [
         "Electron",
         "React",
@@ -175,7 +175,7 @@ export default function ProjectSection() {
       description: t("portfolio-site.description"),
       poster: "/images/project/portfolio-site.webp",
       recording: "/images/project/포트폴리오_웹.gif",
-      link: "https://github.com/gyeongseokKang/kang_portfolio",
+      link: "https://github.com/handykang/kang_portfolio",
       stacks: [
         "React",
         "Typescript",
